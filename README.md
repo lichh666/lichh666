@@ -1,17 +1,13 @@
 # 你好，我是李承鸿 (Chenghong Li)
 
 <p align="left">
-  <b>简体中文</b> | <a href="./README_en.md">English</a>
+  <b>简体中文</b> | <a href="./README_en.md">English</a> &nbsp;·&nbsp;
+  🏫 中山大学 · 智能科学与技术 &nbsp;·&nbsp;
+  📍 深圳 &nbsp;·&nbsp;
+  ✉️ <a href="mailto:chenghongli132@gmail.com">chenghongli132@gmail.com</a>
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/SYSU-智能科学与技术-005826?style=flat-square" alt="SYSU" />
-  <img src="https://img.shields.io/badge/Location-深圳%20Shenzhen-2563EB?style=flat-square" alt="Shenzhen" />
-  <a href="mailto:chenghongli132@gmail.com"><img src="https://img.shields.io/badge/Email-chenghongli132%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Python%20%7C%20PyTorch-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B17%20%7C%20ROS-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17" />
-  <img src="https://img.shields.io/badge/Go%20%7C%20Raft-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-</p>
+`Python / PyTorch` · `C++17 / ROS / Eigen3` · `Go / Raft` · `GitHub Actions CI`
 
 **中山大学智能工程学院 · 智能科学与技术专业 2024 级本科生**（2024.09 – 2028.06 预计），坐标深圳。
 
