@@ -69,7 +69,6 @@ My work focuses on **intelligent systems and core engineering** across **open-vo
   - **Core Coursework**: Distributed Systems, Computer Vision, Deep Learning, Mobile Robot Planning & Control, Data Structures & Algorithms, Modern Control Theory, Automatic Control Principles.
 - **Competitions**:
   - 🏆 **15th China Robotics & AI Competition (Baidu Apollo Autonomous Driving Track)** — **National 3rd Prize & Guangdong 2nd Prize** (Team Leader; led core module development, integration, and debugging).
-  - 📐 Participant in CUMCM (China Undergraduate Mathematical Contest in Modeling) and APMCM.
 
 ---
 
